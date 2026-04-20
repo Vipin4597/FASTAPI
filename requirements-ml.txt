@@ -1,0 +1,3 @@
+# model.pkl was trained with scikit-learn 1.6.1; newer sklearn breaks unpickling
+# (InconsistentVersionWarning / AttributeError: _RemainderColsList).
+scikit-learn==1.6.1
